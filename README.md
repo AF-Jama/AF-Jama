@@ -1,14 +1,35 @@
-- 👋 Hi, I’m @AF-Jama
-- 👀 I’m interested in software engineering.
-- 🤹 Skills - NodeJS,ReactJS,JavaScript,TypeScript,HTML,CSS,Python,C,Relational Databases(MYSQL),Non Relational Databases(MongoDB),Linux,Docker,Computer Networking and AWS.
-- 🌱 I’m currently learning computer networking
-- 💞️ I’m looking to collaborate on a Custom Password manager 
-- 📫 How to reach me ...
-- 🗐 www.jamanets.com
+Hi, I’m `@AF-Jama`
 
-- Most recent projects
-- Realtime chat room - https://topic-room.vercel.app
-- Ecommerce store - https://ecommerce-sable-five.vercel.app
+My personal site can be found [here](https://www.jamanets.com)
+
+#### Skills
+```
+    Linux,
+    C,  
+    JavaScript, 
+    TypeScript, 
+    Python, 
+    HTML, 
+    CSS, 
+    Node.js
+    React.js
+    Web Development,
+    Databases,
+    Docker,
+    Redis,
+    Computer Networking,
+    Git,
+    Bash
+
+```
+
+#### Ambition
+
+```
+    My ambition is to build software that provides useful value.
+
+```
+
 - [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=AF-Jama)](https://github.com/anuraghazra/github-readme-stats)
 
 <!---
