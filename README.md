@@ -20,14 +20,12 @@ My personal site can be found [here](https://www.jamanets.com)
     Computer Networking,
     Git,
     Bash
-
 ```
 
 #### Ambition
 
 ```
     My ambition is to build software that provides useful value.
-
 ```
 
 - [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=AF-Jama)](https://github.com/anuraghazra/github-readme-stats)
